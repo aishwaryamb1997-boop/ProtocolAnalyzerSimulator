@@ -41,6 +41,8 @@ Commands, converters, state binding
 Production-ready UI patterns
 
 🏗️ Architecture Overview
+
+
 <img width="342" height="223" alt="image" src="https://github.com/user-attachments/assets/636ba1d4-1fd9-4e4c-b93e-735f6d7c11d7" />
 
 🎮 Demo Walkthrough (Inputs → Outputs)
