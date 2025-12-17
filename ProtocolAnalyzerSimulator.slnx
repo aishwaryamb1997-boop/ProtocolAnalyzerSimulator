@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ProtocolAnalyzer.Core/ProtocolAnalyzer.Core.csproj" Id="544642d2-905c-4834-b627-820f17d4000b" />
+  <Project Path="ProtocolAnalyzer.Wpf/ProtocolAnalyzer.Wpf.csproj" Id="acc54327-9925-42b3-bfcc-99de10264ce4" />
+</Solution>

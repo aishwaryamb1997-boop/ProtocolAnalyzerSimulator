@@ -1,0 +1,53 @@
+﻿<Window x:Class="ProtocolAnalyzer.Wpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:ProtocolAnalyzer.Wpf.ViewModels"
+        Title="Protocol Analyzer Simulator"
+        Width="1200"
+        Height="800"
+        Background="#121212">
+
+    <Window.DataContext>
+        <vm:MainViewModel />
+    </Window.DataContext>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="220"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Navigation Panel -->
+        <StackPanel Grid.Column="0" Background="#1F1F1F">
+            <TextBlock Text="NAVIGATION"
+               Foreground="White"
+               FontWeight="Bold"
+               Margin="10"/>
+
+            <Button Content="Dashboard"
+            Margin="10"
+            Command="{Binding ShowDashboardCommand}"/>
+
+            <Button Content="Trigger Rules"
+            Margin="10"
+            Command="{Binding ShowTriggerRulesCommand}"/>
+
+            <Button Content="Packet Trace"
+            Margin="10"
+            Command="{Binding ShowPacketTraceCommand}"/>
+
+            <Button Content="Timeline"
+            Margin="10"
+            Command="{Binding ShowTimelineCommand}"/>
+
+            <Button Content="Trigger State"
+            Margin="10"
+            Command="{Binding ShowTriggerStateCommand}"/>
+        </StackPanel>
+
+
+        <!-- Content Area -->
+        <ContentControl Grid.Column="1"
+                        Content="{Binding CurrentView}"/>
+    </Grid>
+</Window>
